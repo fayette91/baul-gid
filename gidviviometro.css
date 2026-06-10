@@ -1,0 +1,52 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g5: #7c3535;
+  --g7: #323A5F;
+}
+
+@font-face {font-family: 'milker';src:url('https://dl.dropbox.com/scl/fi/y1153xiz4cyeh6lwsekzy/Milker.otf?rlkey=dpibpeyd5k2gico48vz36g5tk&st=rfeqyudh&dl=0');}
+
+.gid-viv-bx {width: 700px; height: 1400px; margin: auto; position: relative; background: url(https://i.imgur.com/mVDwcEz.jpg); background-size: 140%; overflow: hidden; border-radius: 30px}
+
+.viv-back {width: 700px; height: 1400px; margin: 0px 0px 0px 0px; position: absolute; background: #555; mix-blend-mode: multiply}
+
+.viv-tit {width: 280px; height: auto; margin: 300px 0px 0px 200px; position: absolute; font-family: milker; color: var(--g7); font-size: 18px; line-height: 130%; text-align: justify}
+
+.viv-tit span {font-family: serif; font-size: 30px; font-weight: bold; color:#aaa; text-transform: uppercase; font-style: italic}
+
+.viv-tit b {font-family:inconsolata; color: #aaa; font-size: 15px; text-transform: uppercase; letter-spacing: 3px}
+
+.viv-tit n {font-family: contrail one; font-weight: bold; text-transform: uppercase; letter-spacing: 4px; font-size: 18px; color: #aaa; background: var(--g7); padding: 2px}
+
+.viv-img {width: 150px; height: 150px; margin: 90px 0px 0px 265px; position: absolute; background: url(https://i.imgur.com/PIxwbnz.gif); background-size: 120%; border-radius: 100%; filter: grayscale(1) brightness(50%); outline: 1px solid #fff; outline-offset: 10px}
+
+.viv-cont {width: 400px; height: 650px; margin: 600px 0px 0px 120px; position: absolute; color: #aaa; overflow: auto; padding: 20px; text-align: justify; font-family: arial; font-size: 12px; line-height: 150%;}
+
+.viv-cont span {font-family: contrail one; color: var(--g7); font-size: 14px; text-transform: uppercase; font-weight: bold}
+
+.viv-cont n {font-family: milker; letter-spacing: 3px; color: #bbb}
+
+.viv-cont::-webkit-scrollbar{background: transparent; width: 8px!important; border: none}
+
+.viv-cont::-webkit-scrollbar-thumb{background: var(--g7)!important; border: 3px solid #000;}
+
+.viv-line {width: 200px; height: 1px; background: #aaa; margin: 580px 0px 0px 240px; position: absolute}

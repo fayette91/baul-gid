@@ -1,0 +1,42 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g5: #7c3535;
+  --g7: #323A5F;
+}
+
+.ven-te-bx {width: 490px; height: auto; margin: auto; position: relative; background: #0a0a0a; border: 15px solid #111; outline: 1px solid #222; outline-offset: -15px; padding: 10px}
+
+.ven-te-fecha {width: auto; height: auto; margin: 5px 0px 0px 370px; padding: 10px; font-family: inconsolata; color: #bbb; background: #111; font-size: 12px; text-align: center; letter-spacing: 2px}
+
+.ven-te-tit {width: auto; height: auto; padding: 20px; margin: auto; font-family: milker; font-size: 25px; color: #aaa; margin-top: 50px}
+
+.ven-te-line {width: 200px; height: 5px; margin: auto; background: var(--g7); margin-top: 10px}
+
+.ven-te-co {width: auto; height: auto; margin: auto; padding: 35px; text-align: justify; margin-top: 20px; color: #aaa; font-size: 13px; line-height: 150%; font-family: barlow; font-weight: 400}
+
+.ven-te-co b {color: var(--g7)}
+
+.ven-te-dats {width: auto; height: auto; padding: 10px; margin: auto; font-family: inconsolata; color: #bbb; text-transform: uppercase; font-size: 10px; font-weight: bold; letter-spacing: 1px; text-align: center; background: #111; margin-top: 5px}
+
+.ven-te-dats i {color: var(--g7)}
+
+.ven-te-bx {--g7: var(--accent)}

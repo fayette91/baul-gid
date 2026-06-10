@@ -1,0 +1,51 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g5: #7c3535;
+  --g7: #323A5F;
+}
+
+.ven-cr-bx {width: 800px; height: auto; margin: auto; position: relative; background: #000; border: 15px solid #222; outline: 1px solid var(--g7); outline-offset: -15px; overflow: hidden}
+
+.ven-cr-tit {width: 760px; height: 50px; margin: 0px 0px 0px 0px; background: #111; padding: 20px; font-family: milker; font-size: 40px; color: #aaa; text-align: left; letter-spacing: 5px}
+
+.ven-cr-box {width: 780px; height: auto; margin: auto; margin-top: -10px; overflow: auto; display: flex; flex-wrap: wrap; padding: 10px;}
+
+.ven-cr-caja {width: 360px; height: 300px; margin: auto; background: #0a0a0a; outline: 1px solid #111; margin-top: 15px; padding: 10px; overflow: auto}
+
+.ven-cr-caja::-webkit-scrollbar{background: #0a0a0a; width: 4px!important; border: none}
+
+.ven-cr-caja::-webkit-scrollbar-thumb{background: var(--g7)!important; border: 1px solid #000}
+
+.ven-cr-month {width: auto; height: auto; padding: 10px; font-family: milker; color: var(--g7); font-size: 20px}
+
+.ven-cr-tema {width: auto; height: auto; margin: auto; background: #000; display: flex; flex-wrap: wrap; padding: 5px}
+
+.ven-cr-icono {width: 20px; height: 20px; padding: 10px; font-size: 20px; text-align: center; color: var(--g7); outline: 1px solid #222; transition: all ease-in-out 0.5s}
+
+.ven-cr-icono:hover {transition: all ease-in-out 0.5s; background: #111}
+
+.ven-cr-titulo {width: 220px; height: auto; padding: 10px; font-family: staatliches; color: var(--g7); font-size: 15px; margin: -5px 0px 0px 0px;}
+
+.ven-cr-titulo a {text-decoration: none; color: var(--g7)!important}
+
+.ven-cr-info {width: 220px; height: auto; font-family: inconsolata; font-size: 10px; color: #aaa; text-transform: uppercase; margin: -15px 0px 0px 50px;}
+

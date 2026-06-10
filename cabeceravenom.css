@@ -1,0 +1,89 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g5: #7c3535;
+  --g7: #323A5F;
+}
+
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g5: #7c3535;
+  --g7: #323A5F;
+}
+
+.ven-p-bx {width: 800px; height: 500px; margin: auto; position: relative; background: #000; border: 15px solid #222; outline: 1px solid var(--g7); outline-offset: -15px;}
+
+.ven-p-img {width: 400px; height: 500px; margin: 0px 0px 0px 0px; background: url(https://i.imgur.com/52S3GTt.jpg); background-size: 100%; filter: grayscale(1) brightness(30%);}
+
+.ven-p-name {width: 380px; height: auto; margin: -75px 0px 0px 0px; position: absolute; font-size: 40px; font-family: milker; line-height: 100%; color: var(--g7); background: rgb(0, 0, 0, .5); padding: 10px}
+
+.ven-p-name span {color: transparent; -webkit-text-stroke: 1px #aaa; font-style: italic}
+
+.ven-p-in {width: 390px; height: 490px; margin: -495px 0px 0px 405px; position: absolute; background: #0a0a0a; }
+
+.ven-p-info {width: 350px; height: 140px; margin: auto; margin-top: 5px; background: #0a0a0a; outline: 1px solid #222; padding: 15px; overflow: auto; font-family: inconsolata; color: #aaa; font-size: 12px; line-height: 130%; font-weight: bold}
+
+.ven-p-info span {font-size: 15px; color: var(--g7); padding: 2px}
+
+.ven-p-info::-webkit-scrollbar{background: #0a0a0a; width: 4px!important; border: none}
+
+.ven-p-info::-webkit-scrollbar-thumb{background: var(--g7)!important; border: 1px solid #0a0a0a}
+
+.ven-p-flx {width: 355px; height: auto; padding: 20px; background: #000; margin-top: 5px; display: flex; flex-wrap: wrap}
+
+.ven-b-ic {width: 20px; height: 20px; margin: auto; outline: 1px solid #222; padding: 20px; text-align: center; font-size: 20px; transition: all ease-in-out 0.7s}
+
+.ven-b-ic a {text-decoration: none; color: var(--g7)!important}
+
+.ven-b-ic:hover {transition: all ease-in-out 0.7s; background: #111;}
+
+.ven-p-music {width: 370px; height: auto; margin: auto; margin-top: 25px; padding: 0px; display: flex; flex-wrap: wrap;}
+
+.ven-music-data {width: 175px; height: auto; padding: 0px; margin: auto; display: flex; margin-top: 10px; background: #111; outline: 1px solid #222}
+
+.ven-music-ic {width: 30px; height: auto; padding: 15px; font-size: 30px; color: var(--g7); background: #020202; text-align: center; margin: 0px 0px 0px 0px}
+
+.ven-music-ti {width: 80px; height: auto; padding: 10px; margin: 0px 0px 0px 0px; font-family: staatliches; color: #eee; font-size: 11px; letter-spacing: 0.5px; background: #111}
+
+.ven-music-art {width: 80px; height: auto; padding: 10px; font-family: inconsolata; font-size: 10px; text-transform: uppercase; color: #bbb; margin: 30px 0px 0px -100px; background: #111}
+
+
+
+
